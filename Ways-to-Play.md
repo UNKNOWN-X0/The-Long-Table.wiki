@@ -23,4 +23,5 @@ A one-phone round is saved on the phone. Close the tab mid-game, and next time t
 ## Display, sound and language (per phone)
 
 <table><tr><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/display-settings.png" width="260" alt="Settings: display, sound, language"><br><sub>Settings: display, sound, language</sub></td></tr></table>
+
 The **Settings** button (⚙) holds **Display** (light, dark or follow the phone, and five woods: Birch, Oak, Teak, Mahogany, Walnut), **Sound** (off until you turn it on) and **Language** (English, Thai or German).

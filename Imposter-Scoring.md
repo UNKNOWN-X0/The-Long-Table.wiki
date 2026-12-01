@@ -25,4 +25,4 @@ Under the plain endings, **Roles in this game** lists each role you switched on:
 - a crew or imposters role scores with its side, plus any bonus on its card (the Pretender gets +2 when the crew wins);
 - a role that switches sides scores with the side it ends on, and earns its bonus only if it had switched.
 
-See [[Roles|Imposter Roles]].
+See [Roles](Imposter-Roles).

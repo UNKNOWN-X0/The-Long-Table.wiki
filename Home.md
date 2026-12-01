@@ -12,8 +12,8 @@ Free party games for friends around one table, on one phone or on everyone's own
 |---|---|
 | Seat the table, and pick one phone or a room | [[Ways to Play]] |
 | See the games | [[Game Library]] |
-| Learn Imposter in two minutes | [[Imposter]] › [[How to Play|Imposter How to Play]] |
-| Change Imposter's rules, add roles, see the scores | [[Settings and Presets|Imposter Settings and Presets]] · [[Roles|Imposter Roles]] · [[Scoring|Imposter Scoring]] |
+| Learn Imposter in two minutes | [[Imposter]] › [How to Play](Imposter-How-to-Play) |
+| Change Imposter's rules, add roles, see the scores | [Settings and Presets](Imposter-Settings-and-Presets) · [Roles](Imposter-Roles) · [Scoring](Imposter-Scoring) |
 | Make your own word packs | [[Word Packs]] |
 | Host rooms on your wifi or a server | [[Hosting and Local Setup]] |
 | Share a pack or a role with every table | [[Sharing with the Community]] |

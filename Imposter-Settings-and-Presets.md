@@ -35,7 +35,7 @@ Imposter's lobby leads with four presets, then a short list of settings. Each se
 - **Last guess:** an imposter who is voted out gets one guess at the word.
 
 **Roles and score**
-- **Special roles:** the role library. See [[Roles|Imposter Roles]].
-- **Keep score:** a running score across the night. See [[Scoring|Imposter Scoring]].
+- **Special roles:** the role library. See [Roles](Imposter-Roles).
+- **Keep score:** a running score across the night. See [Scoring](Imposter-Scoring).
 
 Display, sound and language are chosen per phone, for the whole table: see [[Ways to Play]].

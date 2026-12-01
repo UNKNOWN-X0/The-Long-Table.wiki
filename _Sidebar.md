@@ -4,10 +4,10 @@
 - [[Ways to Play]]
 - [[Game Library]]
   - **[[Imposter]]**
-    - [[How to Play|Imposter How to Play]]
-    - [[Settings and Presets|Imposter Settings and Presets]]
-    - [[Roles|Imposter Roles]]
-    - [[Scoring|Imposter Scoring]]
+    - [How to Play](Imposter-How-to-Play)
+    - [Settings and Presets](Imposter-Settings-and-Presets)
+    - [Roles](Imposter-Roles)
+    - [Scoring](Imposter-Scoring)
 - [[Word Packs]]
 
 **Run and share**

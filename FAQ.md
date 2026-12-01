@@ -6,6 +6,7 @@ No. It runs in the browser; add it to your home screen if you like.
 **Why can't I make a room on the website?**
 
 <table><tr><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/join-a-room.png" width="220" alt="What the website says about rooms"><br><sub>What the website says about rooms</sub></td></tr></table>
+
 GitHub Pages only serves files, and rooms need the small Node server. Run `npm run party` on a computer on your wifi, or host it online. See [[Hosting and Local Setup]].
 
 **Can we play offline?**

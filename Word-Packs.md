@@ -12,6 +12,7 @@ Ten packs of a hundred words per language: Food & Drink, Animals, Places, Movies
 ## Write your own
 
 <table><tr><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/pack-editor.png" width="240" alt="The editor quotes skipped lines"><br><sub>The editor quotes skipped lines</sub></td><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/face-picker.png" width="240" alt="Name, emoji or icon"><br><sub>Name, emoji or icon</sub></td></tr></table>
+
 **Add a pack**, then:
 - **Words:** one entry per line, `word, near miss`; the near miss is optional. The editor quotes every line it could not use and warns about risky near misses.
 - **Write it with AI:** copies a ready prompt into any AI chat; paste the answer back.
@@ -26,6 +27,7 @@ Packs stay on your phone (up to 20). A table's own packs show under **Your packs
 ## From the community
 
 <table><tr><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/community-packs.png" width="240" alt="From the community, with the 18+ badge"><br><sub>From the community, with the 18+ badge</sub></td><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/pack-sheet.png" width="240" alt="Every word and its near miss"><br><sub>Every word and its near miss</sub></td></tr></table>
+
 Packs players shared, read before they were added: **Anime**, **Snacks**, **Coding languages & terms**, **Dinosaurs**, **Astronomy** and **Alcohol** in English, so far. **Add to my packs** saves your own copy to play and change.
 
 A pack meant for adult tables, such as Alcohol, carries an **18+** badge. It is a badge, never a filter: nothing is hidden. Your own copy keeps the badge.
