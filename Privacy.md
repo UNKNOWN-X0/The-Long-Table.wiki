@@ -1,5 +1,7 @@
 # Privacy
 
+<table><tr><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/card-crew.png" width="220" alt="Your card shows only while you hold it"><br><sub>Your card shows only while you hold it</sub></td></tr></table>
+
 - **No account, no analytics, no tracking.** Nothing is collected.
 - **On one phone, everything stays on that phone:** the table and emblems, settings, your packs and roles, scores, display, sound and language, and a saved round. It lives in the browser's local storage; a private window forgets it.
 - **Community packs and roles ship with the site**, so nothing is fetched from GitHub while you play.

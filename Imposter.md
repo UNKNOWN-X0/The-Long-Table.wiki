@@ -4,6 +4,8 @@
 
 Everyone but the imposters gets the same secret word. Give one-word clues, argue, and vote out who is faking it. **3 to 12 players**, on one phone or in a room. It is played with [[Word Packs]].
 
+<table><tr><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/lobby.png" width="240" alt="The lobby: the table and Deal"><br><sub>The lobby: the table and Deal</sub></td><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/settings-rows.png" width="240" alt="Settings below it"><br><sub>Settings below it</sub></td></tr></table>
+
 | Page | What it covers |
 |---|---|
 | [[How to Play|Imposter How to Play]] | The four steps, every way to win, and tips |

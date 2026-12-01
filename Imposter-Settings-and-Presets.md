@@ -6,6 +6,8 @@ Imposter's lobby leads with four presets, then a short list of settings. Each se
 
 ## Presets
 
+<table><tr><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/presets.png" width="260" alt="Four presets, then your own rules"><br><sub>Four presets, then your own rules</sub></td></tr></table>
+
 | Preset | What the evening is like |
 |---|---|
 | **Standard** | The game as it comes: four rounds, a near miss for the imposter. |
@@ -14,6 +16,8 @@ Imposter's lobby leads with four presets, then a short list of settings. Each se
 | **Chaos** | A random number of imposters, nobody told who they are, unlimited rounds, no calling the word. |
 
 ## Settings
+
+<table><tr><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/settings-rows.png" width="240" alt="One row per setting"><br><sub>One row per setting</sub></td><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/setting-sheet.png" width="240" alt="Tap one to choose"><br><sub>Tap one to choose</sub></td></tr></table>
 
 **Words**
 - **Word language:** the language the words are in, separate from the interface language.

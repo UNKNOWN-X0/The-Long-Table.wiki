@@ -21,6 +21,9 @@ Free party games for friends around one table, on one phone or on everyone's own
 
 Questions? Try the [[FAQ]], or open an [issue](https://github.com/UNKNOWN-X0/The-Long-Table/issues/new/choose).
 
+
+<table><tr><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/hub.png" width="240" alt="The hub: seat everyone once"><br><sub>The hub: seat everyone once</sub></td><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/lobby.png" width="240" alt="A game's lobby"><br><sub>A game's lobby</sub></td><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/clues.png" width="240" alt="A round of clues"><br><sub>A round of clues</sub></td></tr></table>
+
 ## At a glance
 
 - **3 to 12 players**, in English, Thai and German. The interface language and the word language are chosen separately.

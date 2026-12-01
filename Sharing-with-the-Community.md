@@ -3,6 +3,8 @@
 Word packs and roles players write can join every table's library, under **From the community**.
 
 ## Share yours
+
+<table><tr><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/share-pack.png" width="240" alt="Send this to anybody, or Share it with everyone"><br><sub>Send this to anybody, or Share it with everyone</sub></td><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/community-packs.png" width="240" alt="Where shared packs appear"><br><sub>Where shared packs appear</sub></td></tr></table>
 1. In the game, open your pack or role.
 2. Tap **Share it with everyone**. A short GitHub form opens with your code filled in: [Share a pack](https://github.com/UNKNOWN-X0/The-Long-Table/issues/new?template=share-a-pack.yml) · [Share a role](https://github.com/UNKNOWN-X0/The-Long-Table/issues/new?template=share-a-role.yml).
 3. Add a name to credit if you like, tick the two boxes, and submit.

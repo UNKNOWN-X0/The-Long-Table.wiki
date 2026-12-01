@@ -6,6 +6,8 @@ Turn on **Keep score** in Imposter's settings for a running score across the nig
 
 ## The plain game
 
+<table><tr><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/what-a-win-is-worth.png" width="240" alt="What a win is worth, with roles"><br><sub>What a win is worth, with roles</sub></td><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/scoreboard.png" width="240" alt="Tonight's scores: the Pretender earned its +2"><br><sub>Tonight's scores: the Pretender earned its +2</sub></td></tr></table>
+
 | Ending | Points |
 |---|---|
 | Imposter called the word mid-round | 3 |

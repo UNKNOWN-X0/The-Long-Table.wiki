@@ -1,5 +1,7 @@
 # Hosting and Local Setup
 
+<table><tr><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/join-a-room.png" width="240" alt="On the website, rooms say they need the server"><br><sub>On the website, rooms say they need the server</sub></td></tr></table>
+
 **One phone** needs nothing but a browser: [play online](https://unknown-x0.github.io/The-Long-Table/). **Rooms** (everyone on their own phone) need the game's small Node server, on your wifi or online.
 
 ## Run it on your computer

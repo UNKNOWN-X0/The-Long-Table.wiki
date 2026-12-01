@@ -6,6 +6,8 @@ Special roles are extra cards on top of crew and imposter. Switch them on in Imp
 
 Tap any role to read its side, what its card shows, how it wins and what it scores, then switch it on for this game.
 
+<table><tr><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/roles-library.png" width="240" alt="The role library"><br><sub>The role library</sub></td><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/role-detail.png" width="240" alt="A role's detail: the Pretender"><br><sub>A role's detail: the Pretender</sub></td></tr></table>
+
 ## Built in
 
 | Role | Side | Their card shows | How they win |
@@ -27,6 +29,8 @@ Roles players shared for every table, reviewed before they were added.
 Switching sides takes a seat, like the Sidekick does, so a game never starts already lost.
 
 ## Write your own
+
+<table><tr><td align="center" valign="top"><img src="https://raw.githubusercontent.com/wiki/UNKNOWN-X0/The-Long-Table/images/role-editor.png" width="260" alt="Write a role: name, face, side"><br><sub>Write a role: name, face, side</sub></td></tr></table>
 
 In the role library, **Write a role**:
 
